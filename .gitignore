@@ -1,0 +1,9 @@
+# Data artifacts (large / regenerable). The universe CSV is checked in.
+data/*
+!data/universe_nifty500.csv
+
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
